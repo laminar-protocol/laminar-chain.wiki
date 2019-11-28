@@ -1,6 +1,6 @@
 # Flowchain
 
-![Flowchain Implementation](./img/protocol.001.jpeg)
+![Flowchain Implementation](./img/flowchain.jpeg)
 
 The Flowchain contains the following modules 
 
