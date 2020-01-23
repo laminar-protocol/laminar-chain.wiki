@@ -1,8 +1,8 @@
-# Flowchain
+# Laminar Chain
 
-![Flowchain Implementation](./img/flowchain.jpeg)
+![Laminar Chain Implementation](./img/flowchain.jpeg)
 
-The Flowchain contains the following modules 
+The Laminar Chain contains the following modules 
 
 - **`orml-oracle`**: is part of the [Open Runtime Module Library](https://github.com/laminar-protocol/open-runtime-module-library), takes price feed, and allows other modules to get price for particular currency
 
@@ -76,6 +76,6 @@ The Flowchain contains the following modules
 
 Our margin trading protocol is currently under review by financial advisors. While the MVP testnet will implement the current version of margin trading protocol, it is expected that the next version will be upgraded to a more elaborated margin trading mechanisms. More details on the upgrade will be disclosed as we progress.
 
-See more details [here](https://github.com/laminar-protocol/flowchain/issues/7)
+See more details [here](https://github.com/laminar-protocol/laminar-chain/issues/7)
 
 
