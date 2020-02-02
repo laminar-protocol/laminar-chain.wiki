@@ -15,7 +15,8 @@ Below are simple guidelines for
 6. withdraw some collaterals from a pool
 
 Testnet available tokens
-| Currency ID   | Symbol        | Description |
+
+| Currency ID   | Symbol        | Description                                 |
 | ------------- |:-------------:| -------------------------------------------:|
 | 0             | LAMI          | Laminar network token for fees, rewards etc.|
 | 1             | aUSD          | Acala USD stablecoin                        |
@@ -25,7 +26,7 @@ Testnet available tokens
 ## Polkadot-UI User Guide
 ### 1. Check available liquidity pools
 **Check Chain State of liquidityPool**
-![Check](./image/checkpool.png)
+![Check](/img/checkpool.png)
 Use `nextPoolId()` to know pools that are available.
 Use `balance` to know how much liquidity the pool has. Note this includes the funds already used in collateral. 
 Use `liquidityPoolOptions` to see details of 
@@ -34,29 +35,29 @@ Use `liquidityPoolOptions` to see details of
 - bid and ask spread in permill, note this will be upgraded to pips in next version
 
 **Used collaterals - Check Chain State of syntheticTokens**
-![Check collateral](./image/checkcollateral.png)
+![Check collateral](/img/checkcollateral.png)
 Check `Chain State` for `syntheticTokens` module
 Use `Positions` check funds used for collaterals for a particular pool and a particular fToken
 Convert hex to decimal number, about 10 aUSD used as collateral. 
 
 ### 2. Mint fTokens
-![Mint](./image/mint.png)
+![Mint](/img/mint.png)
 Use USD stablecoin as collateral to mint fEUR. 
 
 ### 3. Redeem fToken
-![Redeem](./image/redeem.png)
+![Redeem](/img/redeem.png)
 Deposit fToken back to obtain USD stablecoin collateral. The price fluctuation in between time and spread taken by the pool would determine whether it is a profiting or losing trade. 
 
 ### 4. Liquidate
-![Liquidate](./image/liquidate.png)
+![Liquidate](/img/liquidate.png)
 The `current collateral ratio` is re-calculated at every deposit/withdraw action with exchange rate at the time. If the `current collateral ratio` is below the `liquidation ratio` which is defined per fToken, then the liquidity pool is open for public liquidation incentivized by a monetary reward.
 
 ### 5. Add More Collateral to Pool
-![Add Collateral](./image/depositliquidity.png)
+![Add Collateral](/img/depositliquidity.png)
 Anyone can deposit more liquidity to a pool.
 
 ### 6. Withdraw Some Collateral from Pool
-![Withdraw Collateral](./image/withdrawliq.png)
+![Withdraw Collateral](/img/withdrawliq.png)
 Only the pool owner can withdraw liquidity from the pool.
 
 ### 
