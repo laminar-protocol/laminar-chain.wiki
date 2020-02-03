@@ -27,7 +27,7 @@ The default oracle server we are using is open sourced [here](https://github.com
 Follow the instructions there to set up environment variable, build and start the server. 
 
 - `SUB_KEY_SEED`: is the hex raw seed of your oracle server account. Make sure it has enough LAMI for transaction fees.
-- `SUB_ENDPOINT`: `testnet wss://testnet-node-1.laminar-chain.laminar.one/ws`
+- `SUB_ENDPOINT`: testnet `wss://testnet-node-1.laminar-chain.laminar.one/ws`
 - `PRICE_FEED_INTERVAL_MS`: price feed interval in milli seconds
 - `FEED_LAMINAR`: as `true`
 
