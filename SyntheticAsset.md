@@ -9,9 +9,8 @@
     - [2.1.4. Liquidate](#214-liquidate)
     - [2.1.5. Add More Collateral to Pool](#215-add-more-collateral-to-pool)
     - [2.1.6. Withdraw Some Collateral from Pool](#216-withdraw-some-collateral-from-pool)
-    - [2.1.7.](#217)
   - [2.2. DApp UI User Guide (coming soon)](#22-dapp-ui-user-guide-coming-soon)
-  - [2.3. SDK Guide](#23-sdk-guide)
+  - [2.3. SDK Guide (coming soon)](#23-sdk-guide-coming-soon)
 
 <!-- /TOC -->
 
@@ -78,8 +77,6 @@ Anyone can deposit more liquidity to a pool.
 ![Withdraw Collateral](./img/withdrawliq.png)
 Only the pool owner can withdraw liquidity from the pool.
 
-### 2.1.7.  
-
 ## 2.2. DApp UI User Guide (coming soon)
 
-## 2.3. SDK Guide
+## 2.3. SDK Guide (coming soon)
