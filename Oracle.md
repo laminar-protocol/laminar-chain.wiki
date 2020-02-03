@@ -20,5 +20,8 @@ Follow the instructions there to set up environment variable, build and start th
 - `PRICE_FEED_INTERVAL_MS`: price feed interval in milli seconds
 - `FEED_LAMINAR`: as `true`
 
+![Check](./img/oracle_feedsuccess.png)
+![Check](./img/oracle_tx.png)
+
 ## Request for Membership 
-Currently it is by invitation only. If you would like to become an oracle provider, please submit your interest [here](https://forms.gle/ycBvTorWv4c25ddc8)
+Membership is by invitation only. If you would like to become an oracle provider, please submit your interest [here](https://forms.gle/ycBvTorWv4c25ddc8)
