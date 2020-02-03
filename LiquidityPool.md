@@ -33,7 +33,7 @@ Below are simple guidelines for
 ### 2.1.3. Enable Synthetic Token for Trade
 ![Enable Trade](./img/pool_enabletrade.png)
 
-See Testnet currency IDs [here](SyntheticAsset.md)
+See Testnet currency IDs [here](SyntheticAsset)
 
 ### 2.1.4. Set up Collateral Ratio
 ![Collateral](./img/pool_setcollateral.png)
