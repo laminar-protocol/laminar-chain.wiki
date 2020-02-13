@@ -35,4 +35,4 @@ Follow the instructions there to set up environment variable, build and start th
 ![Check](./img/oracle_tx.png)
 
 ## 2.3. Request for Membership 
-Membership is by invitation only. If you would like to become an oracle provider, please submit your interest [here](https://forms.gle/ycBvTorWv4c25ddc8)
+Membership is by invitation only. If you would like to become an oracle provider, please submit your interest [here](https://forms.gle/5mdQT3gTR2Y2ZJSk8)
