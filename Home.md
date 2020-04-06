@@ -101,8 +101,22 @@ The Laminar Chain contains the following modules
   
     ```
     // Dispatchable methods
-    fn openPosition(origin, pair: TradingPair, pool: LiquidityPoolId, base_amount: Balance)
-    fn closePosition(origin, position_id: PositionId)
+   fn open_position(origin, pool: LiquidityPoolId, pair: TradingPair, leverage: Leverage, #[compact] leveraged_amount: Balance, price: Price)
+    fn close_position(origin, position_id: PositionId, price: Price)
+    fn deposit(origin, #[compact] amount: Balance)
+    fn withdraw(origin, #[compact] amount: Balance)
+    ```
+
+    ```
+    // RPC methods
+    #[rpc(name = "marginProtocol_equity_of_trader")]
+    fn equity_of_trader(who: AccountId) -> Option<Fixed128>
+
+    #[rpc(name = "marginProtocol_margin_level")]
+    fn margin_level(who: AccountId) -> Option<Fixed128>
+
+    #[rpc(name = "marginProtocol_unrealized_pl_of_trader")]
+    fn unrealized_pl_of_trader(who: AccountId) -> Option<Fixed128>
     ```
 
 - `primitives`: constants for supported leverages, currencies etc
