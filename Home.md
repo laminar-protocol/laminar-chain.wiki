@@ -28,7 +28,7 @@ The Laminar Chain contains the following modules
 			#[compact] amount: BalanceOf<T>,)
     ```
 
-- **`liquidity_pools`**: assets in the liquidity pool are used as collaterals in synthetic asset and margin trading. Anyone can `create_pool` and `deposit_liquidity`, only owner can `remove_pool` and `disable_pool`, owner can set `bid_spread` and `additional_collateral_ratio`, and specify which trades are supported by this pool
+- **`margin_liquidity_pools`**: assets in the liquidity pool are used as collaterals in margin trading. Anyone can `create_pool` and `deposit_liquidity`, only owner can `remove_pool` and `disable_pool`, owner can set `spread`, `additional_swap` and `min_leveraged_amount`, and specify which trades are supported by this pool
 
     ```
     // Dispatchable methods
@@ -37,9 +37,42 @@ The Laminar Chain contains the following modules
     fn remove_pool(origin, pool: LiquidityPoolId)
     fn deposit_liquidity(origin, pool: LiquidityPoolId, amount: Balance)
     fn withdraw_liquidity(origin, pool: LiquidityPoolId, amount: Balance)
-    fn set_bid_spread(origin, pool: LiquidityPoolId, currency_id: CurrencyId, ask: Permill, bid: Permill)
+    fn set_spread(origin, pool: LiquidityPoolId, pair: TradingPair, bid: Permill, ask: Permill)
+    fn set_enabled_trades(origin, pool: LiquidityPoolId, pair: TradingPair, enabled: Leverages)
+    fn set_additional_swap(origin, pool_id: LiquidityPoolId, rate: Fixed128)
+    fn liquidity_pool_enable_trading_pair(origin, pool_id: LiquidityPoolId, pair: TradingPair)
+    fn liquidity_pool_disable_trading_pair(origin, pool_id: LiquidityPoolId, pair: TradingPair)
+    fn set_min_leveraged_amount(origin, pool_id: LiquidityPoolId, amount: Balance)
+    ```
+
+    ```
+    // Dispatchable methods by ROOT or financial council
+    fn set_swap_rate(origin, pair: TradingPair, rate: SwapRate)
+    fn set_max_spread(origin, pair: TradingPair, max_spread: Permill)
+    fn set_accumulate(origin, pair: TradingPair, frequency: T::BlockNumber, offset: T::BlockNumber)
+    fn enable_trading_pair(origin, pair: TradingPair)
+    fn disable_trading_pair(origin, pair: TradingPair)
+    fn set_default_min_leveraged_amount(origin, amount: Balance)
+    ```
+
+- **`synthetic_liquidity_pools`**: assets in the liquidity pool are used as collaterals in synthetic asset. Anyone can `create_pool` and `deposit_liquidity`, only owner can `remove_pool` and `disable_pool`, owner can set `spread` and `additional_collateral_ratio`, and specify enabled synthetics
+
+    ```
+    // Dispatchable methods
+    fn create_pool(origin)
+    fn disable_pool(origin, pool: LiquidityPoolId)
+    fn remove_pool(origin, pool: LiquidityPoolId)
+    fn deposit_liquidity(origin, pool: LiquidityPoolId, amount: Balance)
+    fn withdraw_liquidity(origin, pool: LiquidityPoolId, amount: Balance)
+    fn set_spread(origin, pool: LiquidityPoolId, currency_id: CurrencyId, bid: Permill, ask: Permill)
     fn set_additional_collateral_ratio(origin, pool: LiquidityPoolId, currency_id: CurrencyId, ratio: Option<Permill>)
-    fn set_enabled_trades(origin, pool: LiquidityPoolId, currency_id: CurrencyId, long: Leverages, short: Leverages)
+    fn set_synthetic_enabled(origin, pool_id: LiquidityPoolId, currency_id: CurrencyId, enabled: bool)
+    ```
+
+    ```
+    // Dispatchable methods by ROOT or financial council
+    fn set_min_additional_collateral_ratio(origin, ratio: Permill)
+    fn set_max_spread(origin, currency_id: CurrencyId, max_spread: Permill)
     ```
 
 - `synthetic_tokens`: represents synthetic assets like fEUR. It is an implementation of MultiCurrency from our [Open Runtime Module Library](https://github.com/laminar-protocol/open-runtime-module-library)
