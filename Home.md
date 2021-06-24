@@ -38,8 +38,6 @@ The Laminar Chain contains the following modules
     fn deposit_liquidity(origin, pool: LiquidityPoolId, amount: Balance)
     fn withdraw_liquidity(origin, pool: LiquidityPoolId, amount: Balance)
     fn set_spread(origin, pool: LiquidityPoolId, pair: TradingPair, bid: Permill, ask: Permill)
-    fn set_enabled_trades(origin, pool: LiquidityPoolId, pair: TradingPair, enabled: Leverages)
-    fn set_additional_swap(origin, pool_id: LiquidityPoolId, rate: Fixed128)
     fn liquidity_pool_enable_trading_pair(origin, pool_id: LiquidityPoolId, pair: TradingPair)
     fn liquidity_pool_disable_trading_pair(origin, pool_id: LiquidityPoolId, pair: TradingPair)
     fn set_min_leveraged_amount(origin, pool_id: LiquidityPoolId, amount: Balance)
@@ -49,7 +47,6 @@ The Laminar Chain contains the following modules
     // Dispatchable methods by ROOT or financial council
     fn set_swap_rate(origin, pair: TradingPair, rate: SwapRate)
     fn set_max_spread(origin, pair: TradingPair, max_spread: Permill)
-    fn set_accumulate(origin, pair: TradingPair, frequency: T::BlockNumber, offset: T::BlockNumber)
     fn enable_trading_pair(origin, pair: TradingPair)
     fn disable_trading_pair(origin, pair: TradingPair)
     fn set_default_min_leveraged_amount(origin, amount: Balance)
